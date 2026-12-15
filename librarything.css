@@ -3,7 +3,7 @@
 @namespace      https://github.com/VMPYRC/userstyles
 @author         VMPYRC
 @description    Modified Dark Mode
-@version        2026.11.05
+@version        2026.12.15
 ==/UserStyle== */
 @-moz-document domain("librarything.com") {
   .lt1nav.has_subnav,
@@ -23,15 +23,17 @@
     --lt-subnav-background-color: #112 !important;
     --lt-table-row-color: #112 !important;
     /* Grey Text */
+    --lt-gray-color: #999 !important;
     --lt-text-grey-color: #999 !important;
+    --lt-tint-dark-6: #999 !important;
     /* White Text */
+    --catalog-accent-icon: #fff !important;
     --lt-brownlogo-color: #fff !important;
     --lt-logo-letter-color: #fff !important;
     --lt-maintabs-textcolor: #fff !important;
     --lt-text-color: #fff !important;
     --lt-text-dark-color: #fff !important;
     --lt-white-color: #fff !important;
-    --catalog-accent-icon:#fff !important;
     /* Hover */
     --lt-box-hover-color: #223 !important;
     --lt-brown-hover-color: #223 !important;
@@ -90,24 +92,25 @@
     --lt-trivia-tan-color-background: #112 !important;
     --lt-trivia-tan-color-trans-background: #112 !important;
     /* Survey */
-    --survey-color-text: #fff;
-    --survey-color-text-muted: #999;
-    --survey-color-border: #fff;
-    --survey-color-background: #112;
     --survey-color-background-alt: #223;
-    --survey-color-primary: #f69;
+    --survey-color-background: #112;
+    --survey-color-border: #fff;
     --survey-color-primary-hover: #0bd;
+    --survey-color-primary: #f69;
+    --survey-color-text-muted: #999;
+    --survey-color-text: #fff;
     /* Padding */
     --lt-padding: 10px;
     /* Other */
-    --lt-poweredit-well-background-color: #223;
     --lt-gradient-section-color: #223;
     --lt-lightbox-overlay-color: #222233aa;
+    --lt-poweredit-well-background-color: #223;
     --lt-tan-selected-subnav: #223;
     --lt-tan-selected: #223;
+    --lt-tint-light-e: #223;
     --pe2-tint-2: #223;
   }
-  /* Color */
+  /* Font Color */
   #article p,
   #article td,
   #article th,
@@ -135,6 +138,7 @@
   body:not(.lt1-5) h1,
   h2,
   h3,
+  mark,
   span#booksselected_div.active,
   table.ddc .num {
     color: #fff !important;
@@ -154,6 +158,7 @@
   .rating i {
     color: #f69 !important;
   }
+
   /* Background-Color */
   .newwork.edit .title_sort_char_picker_item.selected,
   .poweredit2_review_preview,
@@ -170,6 +175,32 @@
   .lt2_sidebar .greenbox:last-child,
   .sidebar_group:last-child {
     border: 1px solid #fff;
+  }
+
+  /* Imagebox */
+  .imagebox {
+    background-color: #334;
+    color: #0bd !important;
+  }
+
+  .imagebox.has-advanced-upload .box__icon {
+    fill: #0bd;
+  }
+  .imagebox.has-advanced-upload {
+    outline: 2px dashed #0bd;
+  }
+  /* Magic Shelf Read */
+  .ms_page {
+    --ms-cream: #fff !important;
+    --ms-gold: #0bd !important;
+    --ms-ink-soft: #fff !important;
+    --ms-ink: #f69 !important;
+    --ms-ochre: #0bd !important;
+    --ms-peach: #fff !important;
+    --ms-rust: #f69 !important;
+  }
+  .ms_scan {
+    background: none;
   }
   /* Mix */
   .ui-state-default,
@@ -267,6 +298,7 @@
   .lt_altsidebar .sidebar_group,
   .lt_filter_band,
   .mr_content_container,
+  .ms_hero,
   .poems h3,
   .reordermodule,
   .table > thead:first-child > tr:first-child > th,
