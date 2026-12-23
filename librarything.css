@@ -3,7 +3,7 @@
 @namespace      https://github.com/VMPYRC/userstyles
 @author         VMPYRC
 @description    Modified Dark Mode
-@version        2026.12.15
+@version        2026.12.23
 ==/UserStyle== */
 @-moz-document domain("librarything.com") {
   .lt1nav.has_subnav,
@@ -76,7 +76,7 @@
     --lt-success-background-color-lighter: #448844aa !important;
     /* Talk Messages */
     --lt-talk-msg-read-color: #223 !important;
-    --lt-talk-msg-unread-color: #f69 !important;
+    --lt-talk-msg-unread-color: #55c !important;
     /* Buttons */
     --lt-button-primary-background-color: #0bd !important;
     --lt-button-primary-background-hover-color: #0ff !important;
